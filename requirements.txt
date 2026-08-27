@@ -1,0 +1,5 @@
+# Development / CPU environment (Windows or Linux)
+# torch assumed present (>= 2.5); install if missing: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers==5.16.1
+numpy>=2.0
+matplotlib>=3.9

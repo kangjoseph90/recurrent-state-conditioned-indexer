@@ -1,0 +1,10 @@
+# Linux + ROCm (AMD Radeon RX 9070 XT) environment, e.g. inside WSL2 Ubuntu.
+# 1) Install torch first from the ROCm wheel index (pick the latest rocm build available):
+#    pip install torch --index-url https://download.pytorch.org/whl/rocm
+# 2) Then:
+transformers==5.16.1
+flash-linear-attention   # optional but recommended: FLA Triton kernels for GDN (fast path)
+numpy>=2.0
+matplotlib>=3.9
+# Optional further speedup for the causal conv (pure-torch fallback works without it):
+# pip install causal-conv1d>=1.5

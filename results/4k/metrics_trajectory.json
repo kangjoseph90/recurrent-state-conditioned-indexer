@@ -1,0 +1,278 @@
+[
+  {
+    "variant": "H",
+    "task": "trajectory",
+    "tag": "4k",
+    "query_params": 658176,
+    "total_params": 922624,
+    "train_seconds": 5.060401916503906,
+    "eval_seconds": 0.0,
+    "epochs_run": 15,
+    "best_val_recall@8": 0.95,
+    "metrics": {
+      "clean": {
+        "recall@1": 0.6,
+        "recall@4": 0.88,
+        "recall@8": 0.945,
+        "mrr": 0.7323970683784979,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      }
+    }
+  },
+  {
+    "variant": "H+",
+    "task": "trajectory",
+    "tag": "4k",
+    "query_params": 3026745,
+    "total_params": 3291193,
+    "train_seconds": 8.493982076644897,
+    "eval_seconds": 0.0,
+    "epochs_run": 17,
+    "best_val_recall@8": 0.96,
+    "metrics": {
+      "clean": {
+        "recall@1": 0.64,
+        "recall@4": 0.9,
+        "recall@8": 0.94,
+        "mrr": 0.7687860095786566,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      }
+    }
+  },
+  {
+    "variant": "S",
+    "task": "trajectory",
+    "tag": "4k",
+    "query_params": 2500352,
+    "total_params": 2764800,
+    "train_seconds": 10.176335573196411,
+    "eval_seconds": 0.0,
+    "epochs_run": 22,
+    "best_val_recall@8": 0.97,
+    "metrics": {
+      "clean": {
+        "recall@1": 0.665,
+        "recall@4": 0.905,
+        "recall@8": 0.96,
+        "mrr": 0.784398293029872,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "shuffled": {
+        "recall@1": 0.665,
+        "recall@4": 0.905,
+        "recall@8": 0.96,
+        "mrr": 0.784398293029872,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@64": {
+        "recall@1": 0.665,
+        "recall@4": 0.905,
+        "recall@8": 0.96,
+        "mrr": 0.784398293029872,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@256": {
+        "recall@1": 0.665,
+        "recall@4": 0.905,
+        "recall@8": 0.96,
+        "mrr": 0.784398293029872,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@1024": {
+        "recall@1": 0.665,
+        "recall@4": 0.905,
+        "recall@8": 0.96,
+        "mrr": 0.784398293029872,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      }
+    }
+  },
+  {
+    "variant": "HS",
+    "task": "trajectory",
+    "tag": "4k",
+    "query_params": 3026688,
+    "total_params": 3291136,
+    "train_seconds": 11.49934434890747,
+    "eval_seconds": 0.0,
+    "epochs_run": 23,
+    "best_val_recall@8": 0.97,
+    "metrics": {
+      "clean": {
+        "recall@1": 0.675,
+        "recall@4": 0.93,
+        "recall@8": 0.965,
+        "mrr": 0.7890788291370189,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "shuffled": {
+        "recall@1": 0.675,
+        "recall@4": 0.93,
+        "recall@8": 0.965,
+        "mrr": 0.7890788291370189,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@64": {
+        "recall@1": 0.675,
+        "recall@4": 0.93,
+        "recall@8": 0.965,
+        "mrr": 0.7890788291370189,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@256": {
+        "recall@1": 0.675,
+        "recall@4": 0.93,
+        "recall@8": 0.965,
+        "mrr": 0.7890788291370189,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@1024": {
+        "recall@1": 0.675,
+        "recall@4": 0.93,
+        "recall@8": 0.965,
+        "mrr": 0.7890788291370189,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      }
+    }
+  },
+  {
+    "variant": "HG",
+    "task": "trajectory",
+    "tag": "4k",
+    "query_params": 2895616,
+    "total_params": 3160064,
+    "train_seconds": 7.092475891113281,
+    "eval_seconds": 0.0,
+    "epochs_run": 14,
+    "best_val_recall@8": 0.95,
+    "metrics": {
+      "clean": {
+        "recall@1": 0.595,
+        "recall@4": 0.865,
+        "recall@8": 0.935,
+        "mrr": 0.7217170867127762,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "shuffled": {
+        "recall@1": 0.595,
+        "recall@4": 0.865,
+        "recall@8": 0.935,
+        "mrr": 0.7212549655006552,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@64": {
+        "recall@1": 0.59,
+        "recall@4": 0.875,
+        "recall@8": 0.935,
+        "mrr": 0.719676536422226,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@256": {
+        "recall@1": 0.595,
+        "recall@4": 0.875,
+        "recall@8": 0.935,
+        "mrr": 0.7218605350216657,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      },
+      "stale@1024": {
+        "recall@1": 0.59,
+        "recall@4": 0.87,
+        "recall@8": 0.935,
+        "mrr": 0.7190098697555594,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      }
+    }
+  },
+  {
+    "variant": "lexical(idf)",
+    "task": "trajectory",
+    "tag": "4k",
+    "query_params": 0,
+    "total_params": 0,
+    "train_seconds": 0.0,
+    "eval_seconds": 0.0,
+    "epochs_run": 0,
+    "best_val_recall@8": null,
+    "metrics": {
+      "clean": {
+        "recall@1": 0.02,
+        "recall@4": 0.105,
+        "recall@8": 0.18,
+        "mrr": 0.08859582654624751,
+        "n": 200,
+        "n_candidates": 63,
+        "random@1": 0.015873015873015872,
+        "random@4": 0.06349206349206349,
+        "random@8": 0.12698412698412698
+      }
+    }
+  }
+]
